@@ -1,9 +1,8 @@
 # lean-backlog
 
 Written results collected for Lean formalization, independently of the work that produced them.
-Items A, B and C are verified in `lean-machine`. Item D (added 12 November 2026, evening) is open.
-Item E ([antidiagonal operators and masking](E-mixed-masking.md), added 1 December 2026) is open:
-three short statements typecheck in `StatementsE.lean`.
+Items A, B, C and [E](E-mixed-masking.md) are verified in `lean-machine`.
+Item D (added 12 November 2026, evening) is open.
 
 **Paper 21 promotion:** the 43 modules used by
 [Tape Transposition and the Matrix Coding Conjecture](../Tape-Transposition-and-the-Matrix-Coding-Conjecture/)
@@ -194,9 +193,10 @@ source audit and written derivation, not a new machine exclusion.
 | B. Codes with a recovery matrix: trace bound, rank bound, sign change | [`B-recovery-matrix.md`](B-recovery-matrix.md) | `two_mul_finrank_fixed_le_of_contraction`, `norm_trace_sq_le_rank_mul`, `two_mul_finrank_fixed_le_of_sign` | ℝ/ℂ and embedded fields for B1–B2; characteristic not two for the sign equation; every field for the bipartite and rank-defect certificates | **proved**, with strengthenings; declarations linked in the item file |
 | C. Whole-row decoders: joint frontier rank and the second rule | [`C-second-rule.md`](C-second-rule.md) | `finrank_rowCode_le_rank`, `finrank_rowCode_le_local`, `finrank_rowCode_le` | any field | **C1–C2 proved**, with a local-invertibility refinement |
 | D. Comparison bounds over every field; Frobenius form of A4; the fixed-term problem | [`D-comparison.md`](D-comparison.md) | `finrank_code_baseChange`, `finrank_code_add_le`, `two_mul_finrank_code_le_pairing`, `two_mul_finrank_code_le_triangle`, `finrank_code_le_compress`, `exists_linear_excess_frobenius`, `problemR_of_problemS` | any field (D5: ℂ) | **open**: seven obligations in [`StatementsD.lean`](StatementsD.lean); two open problems stated as propositions |
+| E. Ranks of block-antidiagonal operators | [`E-mixed-masking.md`](E-mixed-masking.md) | `rank_add_transpose_eq_rank_one_add_mul_self`, `rank_le_rank_antiDiag`, `rank_one_add_mul_self_antiDiag` | any field | **E1–E3 proved**, with sharp stability and partial-matching bounds in [`BlockAntidiagonal.lean`](../lean-machine/LeanMachine/BlockAntidiagonal.lean). Original statements in [`StatementsE.lean`](StatementsE.lean). |
 
-All original statements date from 12 November 2026. Their written proofs are in the Markdown files.
-A1–A4, B1–B3 and C1–C2 are now kernel-checked in Lean. Formalization
+Items A–D date from 12 November 2026 and item E from 1 December 2026. Their written proofs are in the Markdown files.
+A1–A4, B1–B3, C1–C2 and E1–E3 are now kernel-checked in Lean. Formalization
 does not by itself assess novelty or the adequacy of hypotheses for a particular machine model.
 
 ## How the files fit together

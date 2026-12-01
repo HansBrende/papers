@@ -5,6 +5,7 @@ import LeanMachine.ColorOrder
 import LeanMachine.IncidenceTrimming
 import LeanMachine.SymmetricHelpers
 import LeanMachine.MatrixRankCertificate
+import LeanMachine.BlockAntidiagonal
 import LeanMachine.LinearRecovery
 import LeanMachine.BucketChains
 import LeanMachine.ThresholdCuts

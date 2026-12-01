@@ -75,6 +75,17 @@ import LeanMachine
 #print axioms LeanMachine.MatrixRankCertificate.finrank_fixed_map_field
 #print axioms LeanMachine.MatrixRankCertificate.supported_matrix_label_certificate_extension
 
+-- BlockAntidiagonal.lean
+#print axioms LeanMachine.BlockAntidiagonal.rank_antiDiag
+#print axioms LeanMachine.BlockAntidiagonal.rank_le_rank_antiDiag
+#print axioms LeanMachine.BlockAntidiagonal.rank_one_add_antiDiag_mul_antiDiag
+#print axioms LeanMachine.BlockAntidiagonal.rank_one_add_mul_self_antiDiag
+#print axioms LeanMachine.BlockAntidiagonal.rank_triangle
+#print axioms LeanMachine.BlockAntidiagonal.rank_add_transpose_eq_rank_one_add_mul_self
+#print axioms LeanMachine.BlockAntidiagonal.attain_rank_error
+#print axioms LeanMachine.BlockAntidiagonal.partial_matching_bounds
+#print axioms LeanMachine.BlockAntidiagonal.twice_size_le_twice_rank_add_rank_symmetrization
+
 -- LinearRecovery.lean
 #print axioms LeanMachine.LinearRecovery.IsRecoverable.exists_coeffs
 #print axioms LeanMachine.LinearRecovery.IsRecoverable.exists_recovery_matrix

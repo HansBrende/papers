@@ -358,6 +358,7 @@ One line per closed front, so that work is not repeated. Reasons and reopening c
 - **X30** A constant plane deficit using only row-closure equalities from pencils at o(n) centres
 - **X31** Transported closure with additive message bills as a stronger coding bound
 - **X32** Bounded Delsarte and translation-invariant rank experiments stopped without a scalable certificate; no all-q or growing-host barrier proved
+- **X33** Decoder-only sufficient conditions (involution, square-zero, matched nullity below half, binary masking): met by Goren–Oort systems (conditional)
 
 ## Maintenance
 

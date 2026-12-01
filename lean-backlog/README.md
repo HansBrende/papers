@@ -2,6 +2,8 @@
 
 Written results collected for Lean formalization, independently of the work that produced them.
 Items A, B and C are verified in `lean-machine`. Item D (added 12 November 2026, evening) is open.
+Item E ([antidiagonal operators and masking](E-mixed-masking.md), added 1 December 2026) is open:
+three short statements typecheck in `StatementsE.lean`.
 
 **Paper 21 promotion:** the 43 modules used by
 [Tape Transposition and the Matrix Coding Conjecture](../Tape-Transposition-and-the-Matrix-Coding-Conjecture/)

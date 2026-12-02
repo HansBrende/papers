@@ -80,9 +80,10 @@ excess of the code's dimension over N/2.
 1. **Expansion.** Put N = 1 + A, so N² = 0. Expanding A^{⊗S} = Π_{i∈S}(1 + N_i) gives Z = Σ_T d_T N^{⊗T}, with
    d_T = Σ_{S ⊇ T, |S| odd} c_S.
 2. **Parity.** Σ_i d_{i} = Σ_{|S| odd} |S|·c_S = Σ_{|S| odd} c_S = d_∅.
-3. **The case d_∅ = 0.** The N^{⊗T} with T ≠ ∅ commute and square to zero, so 1 + Z is 1 plus a nilpotent and has
-   kernel 0.
-4. **The case d_∅ = 1.** Then some d_{i} ≠ 0 by step 2. Let I₁ be the nonempty set of such i.
+3. **The case d_∅ ≠ 1.** Then 1 + Z = (1 + d_∅)·1 + Σ_{T≠∅} d_T N^{⊗T}. The N^{⊗T} with T ≠ ∅ commute and square to
+   zero, so 1 + Z is a nonzero scalar plus a nilpotent, hence injective, and its kernel is 0.
+4. **The case d_∅ = 1.** Then 1 + Z = Σ_{T≠∅} d_T N^{⊗T}, and some d_{i} ≠ 0 by step 2. Let I₁ be the nonempty set
+   of such i.
 5. **Jordan form.** K^n splits into Jordan blocks of size 1 (where N = 0) and size 2. Their dimension fractions
    are α = 2ρ − 1 and β = 2 − 2ρ.
 6. **The summand at P.** Take the tensor summand whose factors are size-2 blocks exactly at P ⊆ [m]. On it, 1 + Z
